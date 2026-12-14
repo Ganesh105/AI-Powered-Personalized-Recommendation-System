@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dashboard</class>
+ <widget class="QWidget" name="Dashboard">
+  <property name="windowTitle">
+   <string>Recommendation Dashboard</string>
+  </property>
+ </widget>
+</ui>

@@ -1,0 +1,45 @@
+✅ User Preferences
+
+✅ Recommendation Engine
+
+✅ Feedback Learning
+
+✅ Java REST Backend
+
+✅ Flutter Mobile/Web Frontend Structure
+
+✅ Database Schema
+
+✅ Data Persistence
+
+✅ Human-in-the-Loop Workflow
+
+Project Structure
+Plain Text
+AIRecommendationSystem/
+ 
+├── desktop-client/
+│ ├── main.cpp
+│ ├── dashboard.ui
+│ ├── login.ui
+│
+├── recommendation-engine/
+│ ├── recommendation.cpp
+│ ├── scoring.cpp
+│ ├── learning.cpp
+│
+├── backend/
+│ ├── UserService.java
+│ ├── RecommendationService.java
+│ ├── DatabaseManager.java
+│
+├── mobile-app/
+│ ├── lib/
+│ │ ├── main.dart
+│ │ ├── dashboard.dart
+│ │ └── api_service.dart
+│
+├── database/
+│ └── schema.sql
+│
+└── docs/

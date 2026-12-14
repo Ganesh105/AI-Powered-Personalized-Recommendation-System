@@ -1,0 +1,41 @@
+Sample Interview Demonstration
+Step 1
+
+Run Desktop Application
+
+Shell
+g++ main.cpp -o app
+./app
+
+Output:
+
+Plain Text
+AI Recommendation Platform
+ 
+Embedded AI Toolkit
+Analytics Dashboard
+Predictive Engine
+Step 2
+
+Show Database
+
+SQL
+SELECT * FROM USERS;
+Step 3
+
+Run Java Backend
+
+Shell
+javac *.java
+java RecommendationService
+Step 4
+
+Run Flutter
+
+Shell
+flutter run
+
+
+Explanation :
+
+"I worked on the desktop application layer using C++ and Qt, implemented recommendation-scoring logic, integrated backend services through Java APIs running on Linux, designed the database schema for user preference management, and extended the solution to mobile and web platforms using Flutter. The system follows a Human-in-the-Loop architecture where user feedback continuously influences future recommendations."
